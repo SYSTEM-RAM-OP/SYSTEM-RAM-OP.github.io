@@ -7,7 +7,7 @@ created_at: 2026-11-22T04:14:21Z
 categories:
   - LuckyBlockTACZ
 tags:
-  - LuckyBlockTACZ1.0.2
+  - LuckyBlockTACZ
 published_at: 2026-11-22T04:23:55.572Z
 ---
 
