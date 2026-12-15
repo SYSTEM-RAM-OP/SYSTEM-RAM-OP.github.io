@@ -1,7 +1,7 @@
 ---
 id: 01M9WY2002PFCXH5HECPGQ8064
 title: 'Lucky Block TACZ NeoForge'
-slug: lucky-block-tacz-neoforge-1.0.6fix2
+slug: neoforge-1.0.4fix2
 status: published
 created_at: 2026-12-15T13:25:18Z
 categories:
@@ -9,7 +9,7 @@ categories:
 description: 'NeoForge 1.0.4-Fix2'
 tags:
   - LuckyBlockTACZ
-published_at: 2026-12-15T13:29:34.828Z
+published_at: 2026-12-15T13:29:34Z
 ---
 
 # LuckyBlock TACZ 1.0.4-Fix2
