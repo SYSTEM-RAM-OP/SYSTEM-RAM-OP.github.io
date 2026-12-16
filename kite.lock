@@ -52,3 +52,14 @@ plugins:
       loads: []
       hooks:
         - build_complete
+  video:
+    version: 0.1.0
+    source: https://cdn.jsdelivr.net/gh/kite-plus/apps@main/index.json
+    resolved: https://cdn.jsdelivr.net/gh/kite-plus/apps@plugin-video-0.1.0/video-0.1.0.zip
+    checksum: sha256:8fc5de4e3007e560751e1c140c68829da3bc6e205dddb126d849ffdbc4665d27
+    tree: sha256:ba1699887f87d724c84d5202d93b6baa563d7af1b86c0d8bf7fe96f17b268d80
+    granted:
+      inject: 1
+      loads: []
+      hooks:
+        - transform_html

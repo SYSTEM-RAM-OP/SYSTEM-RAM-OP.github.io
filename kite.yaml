@@ -71,9 +71,11 @@ theme:
       - icon: auto
         label: 标签
         url: /tags/
+    books_page: ""
+    movies_page: ""
   name: almanac
 plugins:
-  enabled: [comments, search]
+  enabled: [comments, search, video]
   settings:
     comments:
       cdn: npmmirror
