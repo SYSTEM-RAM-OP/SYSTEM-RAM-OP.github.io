@@ -57,9 +57,6 @@ theme:
     github_user: SYSTEM-RAM-OP
     nav:
       - icon: auto
-        label: 动态
-        url: /trends/
-      - icon: auto
         label: 友链
         url: /friend-link/
       - icon: auto
