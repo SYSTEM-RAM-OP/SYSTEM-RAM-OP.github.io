@@ -4,6 +4,6 @@ title: Github
 slug: github
 status: published
 created_at: 2026-12-16T10:22:27Z
-layout: project
-published_at: 2026-12-16T10:22:37.338Z
+layout: projects
+published_at: 2026-12-16T10:22:37Z
 ---
