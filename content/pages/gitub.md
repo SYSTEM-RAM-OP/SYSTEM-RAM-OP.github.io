@@ -1,9 +1,9 @@
 ---
 id: 01M9Z5ZX5A8412QC03065FQ57P
-title: Github
-slug: github
+title: 友链
+slug: friend-link
 status: published
 created_at: 2026-12-16T10:22:27Z
-layout: projects
+layout: links
 published_at: 2026-12-16T10:22:37Z
 ---
