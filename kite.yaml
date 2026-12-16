@@ -6,6 +6,7 @@ site:
   timezone: Asia/Shanghai
   keywords:
     - SYSTEM-RAM-OP
+    - blo-g.us.ci
 
 content:
   store: file
@@ -41,9 +42,35 @@ theme:
         label: SYSTEM-RAM-OP
         platform: youtube
         url: https://youtube.com/@SYSTEM-RAM-OP
+      - hidden: false
+        label: OpenList
+        platform: other
+        url: https://pan.blo-g.us.ci/
+      - hidden: false
+        hint: 本博客
+        label: 本博客
+        platform: other
+        url: https://blo-g.us.ci/
     web_fonts: true
-    about_page: ""
-    feed_page: /feed/
+    feed_page: /rss/
+    home_count: 5
+    github_user: SYSTEM-RAM-OP
+    nav:
+      - icon: auto
+        label: 动态
+        url: /trends/
+      - icon: auto
+        label: 友链
+        url: /friend-link/
+      - icon: auto
+        label: 关于
+        url: /about/
+      - icon: auto
+        label: 文章
+        url: /posts/
+      - icon: auto
+        label: 标签
+        url: /tags/
   name: almanac
 plugins:
   enabled: [comments, search]
