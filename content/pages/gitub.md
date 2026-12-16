@@ -18,5 +18,5 @@ groups:
         url: https://pan.blo-g.us.ci/
         desc: OpenList Cloud drive link.
         avatar: https://res.oplist.org/logo/logo.svg
-apply: false
+apply: true
 ---
