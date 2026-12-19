@@ -2,12 +2,13 @@
 id: 01MA639W586FY6G3QY3NJ5C6J9
 title: Lucky Block TACZ NeoForge 1.0.5-Fix
 slug: neoforge-1.0.5-fix
-status: draft
+status: published
 created_at: 2026-12-19T02:50:09Z
 categories:
   - LuckyBlockTACZ
 tags:
   - LuckyBlockTACZ
+published_at: 2026-12-19T02:51:37.403Z
 ---
 
 # LuckyBlockTACZ 1.0.5-Fix — NeoForge 1.21.1
