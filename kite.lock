@@ -13,6 +13,20 @@ themes:
     checksum: sha256:eefe665fe13f73202e7b800a82f3313007b62043426c4e464567ecccb2b4a440
     tree: sha256:8afb3674f4308f814e96c49f22b7a80faae6de7090f55fde7ad1d4954a22c839
 plugins:
+  analytics:
+    version: 0.1.0
+    source: https://cdn.jsdelivr.net/gh/kite-plus/apps@main/index.json
+    resolved: https://cdn.jsdelivr.net/gh/kite-plus/apps@plugin-analytics-0.1.0/analytics-0.1.0.zip
+    checksum: sha256:077e540c3da8cd0e2c73656a77a12b19a2cf38f0ef742cab8315cc9a4107a17c
+    tree: sha256:64f462e537e3d856a070a83809ef8b9c2be3dc24e7bf403319e803310e48d6d6
+    granted:
+      inject: 4
+      loads:
+        - cloud.umami.is
+        - hm.baidu.com
+        - plausible.io
+        - www.googletagmanager.com
+      hooks: []
   comments:
     version: 0.1.0
     source: https://cdn.jsdelivr.net/gh/kite-plus/apps@main/index.json

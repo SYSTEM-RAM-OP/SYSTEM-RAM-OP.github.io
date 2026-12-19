@@ -77,9 +77,13 @@ theme:
     movies_page: ""
   name: almanac
 plugins:
-  enabled: [comments, search, video]
+  enabled: [comments, search, video, analytics]
   settings:
     comments:
       cdn: npmmirror
       provider: waline
       server: https://instance.waline.infvar.com/site-84d7wy
+    analytics:
+      provider: umami
+      umami_id: 388cbb70-486b-4160-9186-fa4f2ed8396c
+      umami_script: https://umami.blo-g.us.ci/script.js
