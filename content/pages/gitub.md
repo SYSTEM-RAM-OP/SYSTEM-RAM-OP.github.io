@@ -10,13 +10,16 @@ groups:
   - name: Friend Links
     desc: Friend Links
     items:
-      - name: SYSTEM-RAM-OP
-        url: https://blo-g.us.ci/
+      - name: Blog
+        url: https://blog.blo-g.us.ci/
         desc: Blog Link
-        avatar: https://blo-g.us.ci/uploads/blog.ico
+        avatar: https://blog.blo-g.us.ci/uploads/blog.ico
       - name: OpenList
         url: https://pan.blo-g.us.ci/
         desc: OpenList Cloud drive link.
         avatar: https://res.oplist.org/logo/logo.svg
+      - name: Home
+        url: https://blo-g.us.ci/
+        desc: Home Link
 apply: true
 ---
