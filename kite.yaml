@@ -82,7 +82,7 @@ plugins:
     comments:
       cdn: npmmirror
       provider: waline
-      server: https://instance.waline.infvar.com/site-84d7wy
+      server: https://waline.blo-g.us.ci/
     analytics:
       provider: umami
       umami_id: 388cbb70-486b-4160-9186-fa4f2ed8396c
