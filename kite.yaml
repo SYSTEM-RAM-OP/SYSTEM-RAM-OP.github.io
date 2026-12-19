@@ -1,7 +1,7 @@
 site:
   title: SYSTEM-RAM-OP的博客
   author: SYSTEM-RAM-OP
-  baseURL: https://blog.blo-g.us.ci
+  baseURL: https://blog.blo-g.us.ci/
   language: zh-cn
   timezone: Asia/Shanghai
   keywords:
